@@ -5,7 +5,7 @@ A full-stack Reddit-inspired social discussion platform where users can create p
 ## 🚀 Features
 
 - User Authentication (Signup/Login)
-- Create, Edit and Delete Posts
+- Create Posts
 - Upvote & Downvote System
 - Comment on Posts
 - User Profiles
